@@ -5,7 +5,7 @@
 
 ## Hello! 
 
-Hello! My name is Kezia, and I'm a passionate system developer student. Every day, I face new challenges and opportunities to learn and grow in this dynamic field of technology.
+Oi! Sou estagiária na Codecon!
 
 - :office_worker: Student at Catolica de Santa Catarina
 - :books: Learning: C#, Python, .NET, JavaScript, C++, C. 
